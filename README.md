@@ -66,8 +66,9 @@
 <p align="center">
   <img src="https://github-readme-stats-extended.vercel.app/api/top-langs/?username=inakyfdz&layout=compact&langs_count=8&bg_color=0A0A0A&title_color=E8202C&text_color=F2F2F2&border_color=E8202C&hide=html,hack" alt="Lenguajes más usados">
 </p>
+
 <p align="center">
-  <img src="https://github-act-graph.rodriaum.com/graph?username=inakyfdz&bg_color=0A0A0A&color=F2F2F2&line=E8202C&point=F2F2F2&area=true&area_color=E8202C&hide_border=true" alt="Gráfico de actividad">
+  <img src="https://github-act-graph.rodriaum.com/graph?username=inakyfdz&bg_color=0A0A0A&title_color=E8202C&color=E8202C&line=E8202C&point=F2F2F2&area=true&area_color=E8202C&hide_border=true" alt="Gráfico de actividad">
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
